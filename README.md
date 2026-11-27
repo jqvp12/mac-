@@ -2,6 +2,7 @@
 
 把 Windows 版 [Paster](https://github.com/wed0n/Paster)（MIT, © 2023 Wed0n）移植到 macOS 的原生实现。
 原理与 Windows 版一致：读取剪贴板，用「基本延迟 + 随机浮动」的节奏逐字符模拟键盘输入，用于绕过禁止粘贴的输入框。
+直接将文件夹下载即可使用
 
 - 原生 Swift + AppKit，无 Electron / Tauri 运行时，安装包约 360 KB
 - 界面、默认值（基本延迟 10、浮动值 5）、3 秒倒计时、错误提示均与原版一致
